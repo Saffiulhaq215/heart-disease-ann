@@ -1,34 +1,35 @@
-## 🚀 Key Engineering Features
+# Heart Disease Prediction using ANN
 
-### 1. Robust Preprocessing Pipeline
-Artificial Neural Networks are sensitive to feature scales.  
-This pipeline includes a **synchronized scaler**. The `StandardScaler` used during training is saved as a `.pkl` file and reloaded by the API. This ensures real time user inputs are transformed exactly the same way as the training data.
+This project predicts the risk of heart disease using an **Artificial Neural Network (ANN)**. It includes a **FastAPI backend** and a **Streamlit dashboard** for interactive predictions.
 
-### 2. High Performance API
-The model is served using **FastAPI**, which provides:
+## 🚀 Features
 
-- **Automatic validation**  
-  Uses **Pydantic** to ensure incoming patient data falls within valid clinical ranges.
+- **ANN Model** trained on UCI Cleveland Heart Disease Dataset
+- **FastAPI API** for predictions
+- **Streamlit Dashboard** for interactive input and visualization
+- Scaler `.pkl` and trained model `.h5` used for consistent preprocessing
+- Docker-ready for deployment
 
-- **Auto documentation**  
-  Interactive Swagger UI available at `/docs`.
+## 📊 Dataset Features
 
-### 3. Containerization
-The entire environment is packaged inside a **Docker image**.  
-This removes environment specific issues and makes deployment simple and consistent.
+- `age` – Age of patient
+- `sex` – Gender (0: Female, 1: Male)
+- `cp` – Chest pain type (0-3)
+- `trestbps` – Resting blood pressure
+- `chol` – Serum cholesterol
+- `fbs` – Fasting blood sugar > 120 mg/dl
+- `restecg` – Resting ECG results (0-2)
+- `thalach` – Maximum heart rate achieved
+- `exang` – Exercise induced angina (0: No, 1: Yes)
+- `oldpeak` – ST depression induced by exercise
+- `slope` – Slope of ST segment
+- `ca` – Number of major vessels (0-3)
+- `thal` – Thalassemia (1-3)
 
----
+## 💻 How to Run
 
-## 🏃 How to Run
+### 1. Clone the repo
 
-### Prerequisites
-
-- Python installed
-- Docker (optional)
-
-### Installation and Execution
-
-#### 1. Clone the repository
 ```bash
-git clone <your-repository-url>
-cd <repository-folder>
+git clone https://github.com/Saffiulhaq215/heart-disease-ann.git
+cd heart-disease-ann
